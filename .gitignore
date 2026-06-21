@@ -1,0 +1,10 @@
+# Keep only R source and README out of version control — exclude the
+# copyrighted paper PDF, class notes, and project brief.
+*.pdf
+
+# R session/artifacts
+.Rhistory
+.RData
+.Rproj.user/
+*.Rout
+Rplots.pdf
